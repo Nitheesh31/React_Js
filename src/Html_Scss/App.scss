@@ -1,0 +1,44 @@
+//Sass
+
+$white_color:white; //use $ and use variable to call same color
+
+@mixin flex{   //use @mixin and used for call function in different classes(flex is a variable)
+    justify-content: center;
+    align-items: center;
+}
+
+.App{
+    background-color: black;
+    color: $white_color;
+    @include flex; //include used to call a function
+    height: 100vh;
+    width: 100%;
+    .form{
+        height: auto;
+        width: 300px;
+        border: 1px solid $white_color;
+        @include flex;
+        gap: 10px;
+        flex-direction: column;
+        padding: 20px;
+        input{
+            padding: 6px;
+            border: none;
+            width: 200px;
+            &:focus{   //pseudocode used in & simple
+                caret-color: red;
+            }
+        }
+        button{
+            width: 60px;
+            border-radius: 5px;
+            background-color: green;
+            color: $white_color;
+            border: none;
+            &:hover{
+                cursor: pointer;
+                background-color: red;
+            }
+        }
+    }
+}

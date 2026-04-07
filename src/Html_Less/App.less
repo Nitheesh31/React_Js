@@ -1,0 +1,50 @@
+//Less
+
+@white:white; //use @ and use variable to call same color
+
+.flex{ //use . and used for call function in different classes(flex is a variable)
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.App{
+    background-color: black;
+    color: @white;
+    .flex(); //.flex() used to call a function
+    height: 100vh;
+    width: 100%;
+    .form{
+        height: auto;
+        width: 300px;
+        border: 1px solid @white;
+       .flex();
+        gap: 10px;
+        flex-direction: column;
+        padding: 20px;
+        input{
+            padding: 6px;
+            border: none;
+            .flex();
+            width: 200px;
+            &:focus{   //pseudocode used in & simple
+                caret-color: red;
+            }
+            &::placeholder{
+                text-align: center;
+            }
+        }
+        button{
+            width: 60px;
+            border-radius: 5px;
+            background-color: green;
+            color: @white;
+            border: none;
+            &:hover{
+                cursor: pointer;
+                background-color:orange;
+            }
+        }
+    }
+}
